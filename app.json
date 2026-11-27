@@ -1,0 +1,33 @@
+{
+  "id": "emqx",
+  "recipe": "emqx-v1",
+  "version": "6.3.3.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-emqx#readme",
+  "official": "https://www.emqx.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "EMQX",
+      "auth": "EMQ and EMQX contributors",
+      "descript": "Connect MQTT clients to a single-node broker and manage it through the EMQX Dashboard.",
+      "important": "Use port 19273 for MQTT and 19283 for the dashboard. The guide gives the initial login locations.",
+      "release_note": "Initial TOS package based on EMQX 6.3.3."
+    },
+    "zh-cn": {
+      "name": "EMQX",
+      "auth": "EMQ 及 EMQX 贡献者",
+      "descript": "通过单节点代理连接 MQTT 客户端，并使用 EMQX 控制台管理代理。",
+      "important": "MQTT 使用 19273 端口，控制台使用 19283 端口。初始凭据见使用说明。",
+      "release_note": "基于 EMQX 6.3.3 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "EMQX",
+      "auth": "EMQ 及 EMQX 貢獻者",
+      "descript": "透過單節點中介服務連接 MQTT 用戶端，並使用 EMQX 控制台管理。",
+      "important": "MQTT 使用 19273 連接埠，控制台使用 19283 連接埠。初始憑證請參閱使用說明。",
+      "release_note": "以 EMQX 6.3.3 為基礎的首個 TOS 版本。"
+    }
+  }
+}
